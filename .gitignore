@@ -1,0 +1,7 @@
+online_retail_II.xlsx
+outputs/cleaned_all.csv
+outputs/cleaned_sales_only.csv
+*.parquet
+*.tmp
+.DS_Store
+Thumbs.db
